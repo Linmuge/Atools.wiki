@@ -7,3 +7,4 @@ xml文件中使用
            <com.gushenge.atools.AutoHeightImage
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"/>
+[[回首页]](https://github.com/Gushenge/Atools/wiki)
