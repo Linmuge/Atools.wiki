@@ -1,4 +1,4 @@
-### 简介
+### 简介[ [UI](https://github.com/Gushenge/Atools/wiki/Ui) and [Util](https://github.com/Gushenge/Atools/wiki/Util) ]
 ###### Atools是一款集成大部分安卓开发所必需的小工具类的框架，它可以使我们的开发过程更为快速，目前主要包含[Ui](https://github.com/Gushenge/Atools/wiki/Ui)和[Util](https://github.com/Gushenge/Atools/wiki/Util)两大类
 
 ### 使用方法
@@ -9,6 +9,7 @@
     
 注: last-release为最后一个版本，具体请查看 [README.md](https://github.com/Gushenge/Atools/blob/master/README.md)
 ### 说明
+##### App的targetSdkVersion应大于或等于23
 ###### 如果需要使用Ui类，项目必须包含
     implementation 'androidx.appcompat:appcompat:last-release'
 ###### 如果使用kotlin库，则必须包含
