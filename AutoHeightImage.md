@@ -11,7 +11,9 @@
 2. anko使用
      ```
      autoHeightImage {
-           setImageResource(R.drawable.autoheightimage)
+     
+     }.lparams{
+
      }
      ```
 [<-go back](https://github.com/Gushenge/Atools/Ui)
