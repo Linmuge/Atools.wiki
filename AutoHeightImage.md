@@ -10,13 +10,8 @@
 
 2. anko使用
      ```
-     inline fun ViewManager.autoHeightImage(init: AutoHeightImage.() -> Unit): AutoHeightImage {
-           return ankoView({ AutoHeightImage(it) }, theme = 0, init = init)
-     }
-     ```
-     ```
      autoHeightImage {
            setImageResource(R.drawable.autoheightimage)
      }
      ```
-[<-go back](https://github.com/Gushenge/Atools/wiki)
+[<-go back](https://github.com/Gushenge/Atools/Ui)
